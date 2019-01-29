@@ -35,12 +35,6 @@ Note: At the conclusion of this step, it is assumed that the "composer.phar" com
 git clone https://github.com/EscherLabs/Graphene.git
 ```
 
-### Make Directories Writeable by the Apache User
-```
-cd Graphene
-chown -R apache storage/
-chown -R apache bootstrap/cache/
-```
 ### Install Dependencies with Composer
 ```
 ~/composer.phar install
