@@ -1,5 +1,5 @@
 ### Overview
-These instructions are for the installation and initial setup of Graphene on a "vanilla" [RHEL 8](https://developers.redhat.com/rhel8/) (beta) Linux Server.
+These instructions are for the installation and initial setup of Graphene on a "vanilla" [RHEL 8](https://developers.redhat.com/rhel8/) (beta) Linux Server.<br>  **[Follow along with the video tutorial HERE](https://www.youtube.com/watch?v=mnrIoTA7njI&feature=youtu.be)**
 
 ### Important! Please Read This Before You Begin:
 Note that as of the writing of this document, RHEL 8 has not yet been released and RHEL 7/Centos 7 is the preferred production OS.  With that said, these instructions can be adapted to older Red Hat / CentOS releases provided that the PHP/mysql version numbers meet the [minimums specified](https://github.com/EscherLabs/Graphene/blob/master/readme.md).  Doing so will likely require the use of additional and unsupported repositories outside the scope of this document. Also note that for the sake of this tutorial, [SELinux has been disabled](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security-enhanced_linux/sect-security-enhanced_linux-enabling_and_disabling_selinux-disabling_selinux).
