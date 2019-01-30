@@ -6,7 +6,7 @@ Note that as of the writing of this document, RHEL 8 has not yet been released a
 
 ### Install All Supporting Packages
 These include PHP (and extensions), MySQL Server, PHP/MySQL, Apache<br>
-```
+```shell
 sudo dnf install php.x86_64 php-json.x86_64 php-mbstring.x86_64 php-xml.x86_64 mysql-server.x86_64 php-mysqlnd.x86_64 httpd.x86_64
 ```
 
@@ -16,26 +16,26 @@ Note: At the conclusion of this step, it is assumed that the "composer" command 
 `sudo cp composer.phar /usr/local/bin/composer`
 
 ### Clone the Git Repository
-```
+```shell
 cd /var/www
 sudo git clone https://github.com/EscherLabs/Graphene.git
 ```
 
 ### Make Directories Writeable by the Apache User
-```
+```shell
 cd /var/www/Graphene
 sudo chown -R apache storage/
 sudo chown -R apache bootstrap/cache/
 ```
 ### Install Dependencies with Composer
-```
+```shell
 cd /var/www/Graphene
 sudo composer install
 ```
 
 ### Create the Apache VHost for Graphene
 Create the following file with your favorite text editor: `/etc/httpd/conf.d/graphene.conf`<br>
-```
+```apache
 <VirtualHost *:80>
      DocumentRoot /var/www/Graphene/public
      UserDir disable
@@ -49,7 +49,7 @@ Create the following file with your favorite text editor: `/etc/httpd/conf.d/gra
 Note: If you have set up a DNS Record which points back to this server/server IP and/or this server will host multiple websites, now is a good time to add a `ServerName my.server.com` directive to the graphene.conf file.
 
 ### Start Relevant Services (mysqld/httpd)
-```
+```shell
 sudo service mysqld start
 sudo apachectl restart
 ```
@@ -62,7 +62,7 @@ You're all set.  If you wish to make changes to the apache server (enable HTTPS/
 
 ### Optional Additional Configurations
 Configure mysql and httpd to start at boot:
-```
+```shell
 sudo systemctl enable mysqld
 sudo systemctl enable httpd
 ```
