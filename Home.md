@@ -1,1 +1,13 @@
-Welcome to the Graphene wiki!
+# Welcome to the Graphene!
+
+Use the index provided to navigate the textual tutorials, or reference the video tutorials below:
+
+### Installing Graphene on RHEL8
+This video goes through the full installation process of installing Graphene on a vanilla RHEL8 Linux server.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mnrIoTA7njI/0.jpg)](https://www.youtube.com/watch?v=mnrIoTA7njI)
+
+### Getting Started with Graphene
+This video provides an introductory walkthrough explaining the hierarchical structure of Graphene (Sites/Groups/Apps/Pages/etc) as well as provides a basic introduction into using Graphene.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qfW0iCJOlwA/0.jpg)](https://www.youtube.com/watch?v=qfW0iCJOlwA)
