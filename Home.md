@@ -4,6 +4,8 @@ Use the index provided to navigate the textual tutorials, or reference the video
 
 ### Installing Graphene on RHEL8
 This video goes through the full installation process of installing Graphene on a vanilla RHEL8 Linux server.
+<br>
+[You can follow along with this tutorial](Installing-Graphene-on-RHEL-8-(beta))
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mnrIoTA7njI/0.jpg)](https://www.youtube.com/watch?v=mnrIoTA7njI)
 
