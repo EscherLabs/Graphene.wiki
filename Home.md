@@ -13,3 +13,8 @@ This video goes through the full installation process of installing Graphene on 
 This video provides an introductory walkthrough explaining the hierarchical structure of Graphene (Sites/Groups/Apps/Pages/etc) as well as provides a basic introduction into using Graphene.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qfW0iCJOlwA/0.jpg)](https://www.youtube.com/watch?v=qfW0iCJOlwA)
+
+### Getting Started with Micro Apps and App Instances
+This video provides a very basic introduction into Micro Apps, App Instances, and Endpoints within Graphene
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/8cJtCwUSNKA/0.jpg)](https://www.youtube.com/watch?v=8cJtCwUSNKA)
