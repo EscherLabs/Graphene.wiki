@@ -1,4 +1,4 @@
-# Welcome to the Graphene!
+# Welcome to Graphene!
 
 Use the index provided to navigate the textual tutorials, or reference the video tutorials below:
 
