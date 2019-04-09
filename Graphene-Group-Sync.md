@@ -1,5 +1,7 @@
 While it is possible to manage groups and group memberships entirely within Graphene (by way of the Admin Interface), it is likely that some Graphene installations may want to take advantage of an automated "group sync" process.  Graphene exposes a number of RESTful APIs to make this possible. 
 
+_A Reference Implementation of the Graphene Group Sync in PHP is available [here](https://github.com/EscherLabs/Graphene/blob/master/examples/group_sync.php)_
+
 ### Table of Contents
 * [Getting Members Of A Group](#getmembers)
 * [Adding Members To A Group](#addmembers)
