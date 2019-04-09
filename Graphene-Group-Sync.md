@@ -1,0 +1,77 @@
+While it is possible to manage groups and group memberships entirely within Graphene (by way of the Admin Interface), it is likely that some Graphene installations may want to take advantage of an automated "group sync" process.  Graphene exposes a number of RESTful APIs to make this possible. 
+
+### Managing Group Memberships
+Use of these APIs assumes that the groups already exist, and have a uniquely defined "slug".  You can use these 3 APIs to fetch the existing members of a group, add new members to a group, and remove existing members from the group.
+#### GET /api/public/groups/members/{slug}?status={external|internal}
+Returns an array of users who are a member of group with the specified "slug"
+##### Parameters
+
+| Parameter     | Param Type    | Required      | Description  |
+| ------------- |---------------|---------------| -------------|
+| slug          |"PATH" variable| true          | This is the unique name/slug of the group |
+| status        |"GET" variable | false         | **external** (list of members which were added via the API), or **internal** (list of users who were added via the admin interface) |
+
+##### Example Inputs:
+###### Path
+GET `/api/public/groups/members/AMAZGROUP`
+
+##### Example Output:
+```json
+[
+  {
+    "unique_id":"12345",
+    "first_name":"Jane",
+    "last_name":"Doe",
+    "email":"jdoe@example.com",
+    "params":{
+      "favorite_pizza":"pepperoni"
+    }
+  },
+  {
+    "unique_id":"67890",
+    "first_name":"John",
+    "last_name":"Doe",
+    "email":"jdoe2@example.com",
+    "params":{
+      "favorite_pizza":"cheese"
+    }
+  }
+]
+```
+#### POST /api/public/groups/members/{slug}
+Accepts an array of users and adds them to the group specified by the group "slug".  
+##### Behavior:
+Users match on either the "unique_id" or "email_address" fields.  
+
+If a given user exists, their user record will be updated with the new information (first_name, last_name, etc) and their additional user parameters will be merged with the existing record.  
+
+If a given user cannot be found, the user will be created.
+##### Parameters
+
+| Parameter     | Param Type           | Required      | Description  |
+| ------------- |----------------------|---------------| -------------|
+| slug          |"PATH" variable       | true          | This is the unique name/slug of the group |
+| members       |x-www-form-urlencoded | true          | x-www-form-urlencoded encoded array of users |
+
+##### Example Inputs:
+###### Path
+POST `/api/public/groups/members/AMAZGROUP`
+###### x-www-form-urlencoded payload
+```
+members[0][unique_id]=12345&members[0][first_name]=Jane&members[0][last_name]=Doe&members[0][email]=jdoe@example.com&members[0][params][favorite_pizza]=pepperoni&members[1][unique_id]=67890&members[1][first_name]=John&members[1][last_name]=Doe&members[1][email]=jdoe2@example.com&members[1][params][favorite_pizza]=cheese
+```
+##### Example Output:
+```json
+{
+  "id":5,
+  "site_id":1,
+  "name":"Amazing Group",
+  "slug":"AMAZGROUP",
+  "unlisted":0,
+  "order":1,
+  "created_at":"2020-01-01 00:00:00",
+  "updated_at":"2020-01-02 00:00:00",
+}
+```
+
+#### DELTE /api/public/groups/members/{slug}
