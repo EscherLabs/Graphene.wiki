@@ -3,9 +3,25 @@ While it is possible to manage groups and group memberships entirely within Grap
 _A Reference Implementation of the Graphene Group Sync in PHP is available [here](https://github.com/EscherLabs/Graphene/blob/master/examples/group_sync.php)_
 
 ### Table of Contents
+* [Setting Up API Access Permissions](#permissions)
 * [Getting Members Of A Group](#getmembers)
 * [Adding Members To A Group](#addmembers)
 * [Deleting Members From A Group](#deletemembers)
+
+### <a name="permissions"></a>Setting Up API Access Permissions
+All APIs for managing and enabling Graphene Group Sync capability require that an "API Account" be set up within the Graphene Interface.  To create an API Account, log into graphene (as a site admin), visit the Admin panel, and click on API Accounts from the sidebar.  From here, you should be able to create, update, and delete API Accounts.
+
+_Note: be careful with these API Accounts, as they enable full and unlimited access to any/all of Graphene's publicly exposed APIs_
+
+Once set up, the Group Sync APIs require [basic HTTP authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).  
+
+Using the `curl` command line tool, a basic API call might look like this (where USERNAME and PASSWORD are the API Account _App Name_ / _App Secret_ specified previously:
+```
+curl \
+  -X GET \
+  -u USERNAME:PASSWORD \
+  https://graphene.example.com/api/public/groups/members/AMAZGROUP
+```
 
 ### Managing Group Memberships
 Use of these APIs assumes that the groups already exist, and have a uniquely defined "slug".  You can use these 3 APIs to fetch the existing members of a group, add new members to a group, and remove existing members from the group.
