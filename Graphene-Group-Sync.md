@@ -1,8 +1,13 @@
 While it is possible to manage groups and group memberships entirely within Graphene (by way of the Admin Interface), it is likely that some Graphene installations may want to take advantage of an automated "group sync" process.  Graphene exposes a number of RESTful APIs to make this possible. 
 
+### Table of Contents
+* [Getting Members Of A Group](#getmembers)
+* [Adding Members To A Group](#addmembers)
+* [Deleting Members From A Group](#deletemembers)
+
 ### Managing Group Memberships
 Use of these APIs assumes that the groups already exist, and have a uniquely defined "slug".  You can use these 3 APIs to fetch the existing members of a group, add new members to a group, and remove existing members from the group.
-#### GET /api/public/groups/members/{slug}?status={external|internal}
+#### <a name="getmembers"></a>GET /api/public/groups/members/{slug}?status={external|internal}
 Returns an array of users who are a member of group with the specified "slug"
 ##### Parameters
 
@@ -38,7 +43,15 @@ GET `/api/public/groups/members/AMAZGROUP`
   }
 ]
 ```
-#### POST /api/public/groups/members/{slug}
+##### Response Codes
+| Code          | Meaning                          |
+| ------------- |----------------------------------|
+| 200           |Success                           |
+| 404           |Group Not Found                   |
+| 400           |Malformed Request (slug missing?) |
+| 500           |Error Processing Request          |
+
+#### <a name="addmembers"></a>POST /api/public/groups/members/{slug}
 Accepts an array of users and adds them to the group specified by the group "slug".  
 ##### Behavior:
 Users match on either the "unique_id" or "email_address" fields.  
@@ -73,5 +86,53 @@ members[0][unique_id]=12345&members[0][first_name]=Jane&members[0][last_name]=Do
   "updated_at":"2020-01-02 00:00:00",
 }
 ```
+##### Response Codes
+| Code          | Meaning                          |
+| ------------- |----------------------------------|
+| 200           |Success (All Users Added to Group)|
+| 404           |Group Not Found                   |
+| 400           |Malformed Request (slug missing?) |
+| 500           |Error Processing Request          |
 
-#### DELTE /api/public/groups/members/{slug}
+#### <a name="deletemembers"></a>DELETE /api/public/groups/members/{slug}
+Accepts an array of users and removes them from the group specified by the group "slug".  
+##### Behavior:
+Users match on the "unique_id" field.  
+
+If a given user exists, they are removed from the specified group.  
+
+_Note: The user is not updated, modified, or changed in any way.  Only their affiliated with the group is changed_
+##### Parameters
+
+| Parameter     | Param Type           | Required      | Description  |
+| ------------- |----------------------|---------------| -------------|
+| slug          |"PATH" variable       | true          | This is the unique name/slug of the group |
+| members       |x-www-form-urlencoded | true          | x-www-form-urlencoded encoded array of users |
+
+##### Example Inputs:
+###### Path
+DELETE `/api/public/groups/members/AMAZGROUP`
+###### x-www-form-urlencoded payload
+```
+members[0][unique_id]=12345&members[1][unique_id]=67890
+```
+##### Example Output:
+```json
+{
+  "id":5,
+  "site_id":1,
+  "name":"Amazing Group",
+  "slug":"AMAZGROUP",
+  "unlisted":0,
+  "order":1,
+  "created_at":"2020-01-01 00:00:00",
+  "updated_at":"2020-01-02 00:00:00",
+}
+```
+##### Response Codes
+| Code          | Meaning                              |
+| ------------- |--------------------------------------|
+| 200           |Success (All Users Removed from Group)|
+| 404           |Group Not Found                       |
+| 400           |Malformed Request (slug missing?)     |
+| 500           |Error Processing Request              |
