@@ -101,7 +101,7 @@ Users match on the "unique_id" field.
 
 If a given user exists, they are removed from the specified group.  
 
-_Note: The user is not updated, modified, or changed in any way.  Only their affiliated with the group is changed_
+_Note: The user is not updated, modified, or changed in any way.  Only their affiliation with the group is changed_
 ##### Parameters
 
 | Parameter     | Param Type           | Required      | Description  |
