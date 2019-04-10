@@ -1,3 +1,3 @@
-![graphene logo](http://graphene.smallcomb.me/assets/img/graphene.png "Graphene Logo")<br>
+<div><img width="350px" src="https://docs.escherlabs.com/assets/images/products/graphene.png"></div>
 by Adam Smallcomb and [Tim Cortesi](mailto:tcortesi@gmail.com) <br>
 in collaboration with [Binghamton University](http://www.binghamton.edu) and [Escher Labs, Inc.](https://www.escherlabs.com)
