@@ -6,6 +6,7 @@ Use the index provided to navigate the textual tutorials, or reference the video
 * [Installing Graphene on RHEL8](#install)
 * [Getting Started with Graphene](#start1)
 * [Getting Started with Micro Apps and App Instances](#start2)
+* [Setting up Graphene Group Sync](#groupsync)
 
 ### <a name="install"></a>Installing Graphene on RHEL8
 This video goes through the full installation process of installing Graphene on a vanilla RHEL8 Linux server.
@@ -23,3 +24,8 @@ This video provides an introductory walkthrough explaining the hierarchical stru
 This video provides a very basic introduction into Micro Apps, App Instances, and Endpoints within Graphene
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/8cJtCwUSNKA/0.jpg)](https://www.youtube.com/watch?v=8cJtCwUSNKA)
+
+### <a name="groupsync"></a>Setting up Graphene Group Sync
+This video details the steps and processes involved in setting up an automated Graphene Group Synchronization.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JCtdLjDg3nI/0.jpg)](https://www.youtube.com/watch?v=JCtdLjDg3nI)
