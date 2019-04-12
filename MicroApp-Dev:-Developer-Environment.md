@@ -58,4 +58,4 @@ div.my-awesome-app {
 ## <a name="forms"></a>Forms
 These are the various forms that are referenced in the micro application.  By default, there are two default forms including "Options" (which are defined in the App Instance by an Admin), and "User Options" (which are defined at runtime by the user).  Additional forms may be defined as well.  
 
-Forms are implemented with the [GrapheneForms library](https://docs.escherlabs.com/GrapheneForms/), and follow the standard [GrapheneForms syntax](https://docs.escherlabs.com/GrapheneForms/examples/).  
+Forms are implemented with the [GrapheneForms library](https://docs.escherlabs.com/GrapheneForms/), and follow the standard [GrapheneForms syntax](https://docs.escherlabs.com/GrapheneForms/docs.html).  
