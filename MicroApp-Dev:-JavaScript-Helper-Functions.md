@@ -1,5 +1,6 @@
-## MicroApp JavaScript Helper Functions
 These functions (callable by `this.app.______`), are available within your app's local context, and can be helpful in providing basic interactivity and other standard functionality within your app.  
+
+_Note: `this.app` is only available within the context of the `this.callback` function.  Please ensure that you have defined a `this.callback` function to ensure full access to the functions below._
 
 ### Table Of Contents
   * [this.app.click](#app-click)
