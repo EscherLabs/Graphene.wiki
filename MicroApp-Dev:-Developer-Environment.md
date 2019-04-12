@@ -1,6 +1,14 @@
 This documentation covers the main IDE (Integrated Developer Environment) for building MicroApps within Graphene.  
 
-### Resources
+| Table of Contents |
+|-------------------|
+| [Resources](#resources) |
+| [Scripts](#scripts) |
+| [Templates](#templates) |
+| [Styles](#styles) |
+| [Forms](#forms) |
+
+## <a name="resources"></a>Resources
 These are the external resources (APIs) that the micro app will utilize to provide interaction with external data feeds and data sources.  
 
 | Field | Description | Options |
@@ -11,12 +19,12 @@ These are the external resources (APIs) that the micro app will utilize to provi
 | Fetch | If checked, the resource will be fetched (via the GET verb) during app initialization | **True** / **False** |
 | Cache | If checked, the resource will be cached for 10 minutes | **True** / **False** |
 
-### Scripts
+## <a name="scripts"></a>Scripts
 This is the javascript which will be executed as part of the micro app.  All micro apps start with a "main" script, but other scripts may be created to help organize code.  The order of scripts may be changed by dragging them above/below each other.  
 
 _Note: At runtime, all "scripts" are concatenated together in the order that they appear in the menu._
 
-### Templates
+## <a name="templates"></a>Templates
 This tab contains the *main* [mustache](https://mustache.github.io/mustache.5.html) template, and provides the ability to build multiple mustache template partials.  At runtime, the *main* template is rendered, along with any partials which are referenced within.  
 
 All templates are written in standard mustache syntax, and may reference data stored in the App Data Object.
@@ -29,7 +37,7 @@ As Graphene utilizes [Bootstrap 3](https://getbootstrap.com/docs/3.3/) and [Font
 I see your favorite color is: 
 <span style="color:{{user.options.favorite_color}}">{{user.options.favorite_color}}</span>
 ```
-### Styles
+## <a name="styles"></a>Styles
 You may add any additional CSS to the page using this editor.  
 
 _Note: CSS provided here is applied globally to the entire page, so it is possible to unintentionally impact other areas of the page not contained within the micro app.  To avoid this, developers are encouraged to wrap their app's main template in a `<div>` with a unique class, and then only apply css to that class.  
@@ -47,7 +55,7 @@ div.my-awesome-app {
   color:blue;
 }
 ```
-### Forms
+## <a name="forms"></a>Forms
 These are the various forms that are referenced in the micro application.  By default, there are two default forms including "Options" (which are defined in the App Instance by an Admin), and "User Options" (which are defined at runtime by the user).  Additional forms may be defined as well.  
 
 Forms are implemented with the [GrapheneForms library](https://docs.escherlabs.com/GrapheneForms/), and follow the standard [GrapheneForms syntax](https://docs.escherlabs.com/GrapheneForms/examples/).  
