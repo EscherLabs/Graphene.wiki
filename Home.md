@@ -7,6 +7,7 @@ Use the index provided to navigate the textual tutorials, or reference the video
 * [Getting Started with Graphene](#start1)
 * [Getting Started with Micro Apps and App Instances](#start2)
 * [Setting up Graphene Group Sync](#groupsync)
+* [Setting up Graphene Single Sign On (with CAS)](#sso)
 
 ### <a name="install"></a>Installing Graphene on RHEL8
 This video goes through the full installation process of installing Graphene on a vanilla RHEL8 Linux server.
@@ -29,3 +30,8 @@ This video provides a very basic introduction into Micro Apps, App Instances, an
 This video details the steps and processes involved in setting up an automated Graphene Group Synchronization.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JCtdLjDg3nI/0.jpg)](https://www.youtube.com/watch?v=JCtdLjDg3nI)
+
+### <a name="sso"></a>Setting up Graphene Single Sign On (with CAS)
+This video details the steps and processes involved in setting up Single Sign On (Specifically CAS) with Graphene.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zhDHSlJsVV8/0.jpg)](https://www.youtube.com/watch?v=zhDHSlJsVV8)
