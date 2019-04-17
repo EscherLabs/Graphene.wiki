@@ -1,10 +1,8 @@
 This document details how to configure Graphene for use with CAS Single-Sign-On, as well as how to map user parameters to Graphene during the sign-on process.  
 
-A video tutorial on getting started with SSO/CAS within Graphene is available [here](https://www.youtube.com/watch?v=zhDHSlJsVV8)
-
-
 | Table of Contents |
 |-------------------|
+| [Video Tutorial](#video) |
 | [CAS Hostname](#cas-hostname) |
 | [CAS Real Hosts](#cas-real-hosts) |
 | [CAS URI](#cas-uri) |
@@ -20,6 +18,9 @@ A video tutorial on getting started with SSO/CAS within Graphene is available [h
 | [Last Name](#last-name) |
 | [Unique ID](#unique-id) |
 | [CAS Data Map](#data-map) |
+
+### <a name="video"></a>Video Tutorial<br>
+<a href="https://www.youtube.com/watch?v=zhDHSlJsVV8"><img width="600" src="https://img.youtube.com/vi/zhDHSlJsVV8/maxresdefault.jpg"></a>
 
 ### <a name="cas-hostname"></a>CAS Hostname:*
 This is the hostname of your CAS Server.
