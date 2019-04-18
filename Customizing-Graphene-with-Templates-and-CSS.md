@@ -1,6 +1,12 @@
 It is possibly to heavily customize your Graphene instance with CSS and custom Templates.
 
-## Custom Theme (CSS)
+|Table of Contents|
+|-----------------|
+|[Custom Theme (CSS)](#custom-theme)|
+|[Custom Templates](#custom-template)|
+|[Custom Micro App / Page Renderer / Template](#custom-render)|
+
+## <a name="custom-theme"></a>Custom Theme (CSS)
 When editing the site, there exists a "Theme" tab where you can provide additional CSS to override the default Graphene CSS.  By default, Graphene uses standard [Bootstrap 3 Classes](https://getbootstrap.com/docs/3.4/css/).  Due to the nature of CSS, however, it is very easy to modify these classes.
 
 ```html
@@ -20,7 +26,7 @@ Note that when pages load within Graphene, the custom CSS is added after Bootstr
 }
 ```
 
-## Custom Templates
+## <a name="custom-templates"></a>Custom Templates
 In addition to modifying the default Graphene CSS, it is also possible to override any of the default Graphene Templates.  
 
 By default, Graphene uses a number of "[mustache](https://mustache.github.io/)" templates to render all apps/pages for the standard end-user view.  These templates are part of the standard Graphene codebase, and are available [here](https://github.com/EscherLabs/Graphene/tree/master/resources/views/mustache/partials).  
@@ -38,7 +44,7 @@ For example, you could override the default "footer.mustache" template as follow
 
 _Note: Where possible, it is always better to override the default CSS vs. changing the default templates.  As new features are added to Graphene, the default templates may change over time.  If you have modified those templates, it is possible that performing a Graphene update **may** break existing or future functionality.  Updates to default templates will be specified in the Graphene release notes, but avoiding changes where possible will make future upgrades far less painful._
 
-## Custom Micro App / Page Renderer / Template
+## <a name="custom-render"></a>Custom Micro App / Page Renderer / Template
 By default, Graphene will render pages and apps with the default Graphene templates.  However, it is possible to define and dynamically swap out the page / app renderer templates by modifying the URL of any given page or app.
 
 #### Alternate Page Renderer / Template Example:
