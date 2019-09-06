@@ -7,6 +7,7 @@ Use the index provided to navigate the textual tutorials, or reference the video
 |[Installing Graphene on RHEL8](#install)|
 |[Getting Started with Graphene](#start1)|
 |[Getting Started with Micro Apps and App Instances](#start2)|
+|[Getting Started with Workflows](#workflows)|
 |[Setting up Graphene Group Sync](#groupsync)|
 |[Setting up Graphene Single Sign On (with CAS)](#sso)|
 
@@ -26,6 +27,11 @@ This video provides an introductory walkthrough explaining the hierarchical stru
 This video provides a very basic introduction into Micro Apps, App Instances, and Endpoints within Graphene
 
 <a href="https://www.youtube.com/watch?v=8cJtCwUSNKA"><img width="600" src="https://img.youtube.com/vi/8cJtCwUSNKA/maxresdefault.jpg"></a>
+
+### <a name="workflows"></a>Getting Started with Workflows
+This video provides a very basic introduction into building Workflows within Graphene
+
+<a href="https://www.youtube.com/watch?v=coZjbzV77mA"><img width="600" src="https://img.youtube.com/vi/coZjbzV77mA/maxresdefault.jpg"></a>
 
 ### <a name="groupsync"></a>Setting up Graphene Group Sync
 This video details the steps and processes involved in setting up an automated Graphene Group Synchronization.
