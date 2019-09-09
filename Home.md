@@ -10,6 +10,7 @@ Use the index provided to navigate the textual tutorials, or reference the video
 |[Getting Started with Workflows](#workflows)|
 |[Setting up Graphene Group Sync](#groupsync)|
 |[Setting up Graphene Single Sign On (with CAS)](#sso)|
+|[Deploying Graphene at Scale (Vertical vs. Horizontal Scaling)](#deploy)|
 
 ### <a name="install"></a>Installing Graphene on RHEL8
 This video goes through the full installation process of installing Graphene on a vanilla RHEL8 Linux server.
@@ -42,3 +43,8 @@ This video details the steps and processes involved in setting up an automated G
 This video details the steps and processes involved in setting up Single Sign On (Specifically CAS) with Graphene.
 
 <a href="https://www.youtube.com/watch?v=zhDHSlJsVV8"><img width="600" src="https://img.youtube.com/vi/zhDHSlJsVV8/maxresdefault.jpg"></a>
+
+### <a name="deploy"></a>Deploying Graphene at Scale (Vertical vs. Horizontal Scaling)
+This short 5-minute video takes a look at Vertical vs. Horizontal scaling for a robust Graphene installation, and introduces some useful AWS Tools which can help with your deployment.
+
+<a href="https://www.youtube.com/watch?v=1cLrtMQ6Tac"><img width="600" src="https://img.youtube.com/vi/1cLrtMQ6Tac/maxresdefault.jpg"></a>
