@@ -191,7 +191,7 @@ app.modal({"title":"Hello","content":"Here is the content!","status":"warning"})
 ```
 
 ## <a name="app-render"></a>app.render(template, data)
-This function renders a mustache template data provided.  
+This function returns a rendered mustache template (via a specified template name), using the data provided.  
 
 | Argument         | Type | Description                                                                          |
 |------------------|---------------|-----------------------------------------------------------------------------|
