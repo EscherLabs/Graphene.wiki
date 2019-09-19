@@ -1,6 +1,6 @@
 These functions (callable by `app.______`), are available within your app's local context, and can be helpful in providing basic interactivity and other standard functionality within your app.  
 
-_Note: `app` is only available within the context of the `this.callback` function.  Please ensure that you have defined a `this.callback` function to ensure full access to the functions below._
+_Note: While `app.data` is available most everywhere, the `app` helper functions mentioned in this document are only available within the context of the `this.callback` function.  Please ensure that you have defined a `this.callback` function to ensure full access to the functions below._
 
 | Table of Contents |
 |-------------------|
