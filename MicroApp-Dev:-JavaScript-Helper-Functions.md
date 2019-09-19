@@ -13,6 +13,7 @@ _Note: While `app.data` is available most everywhere, the `app` helper functions
 | [app.update](#app-update) |
 | [app.form](#app-form) |
 | [app.grid](#app-grid) |
+| [app.alert](#app-alert) |
 
 ## <a name="app-click"></a>app.click(selector, callback)
 This function registers a callback which is triggered when a user clicks on a DOM element matching the specified selector.
@@ -87,3 +88,15 @@ This function instantiates and returns an instance of the [GrapheneDataGrid](htt
 |------------------|------|--------------------------------------------------------------------------------------|
 | name             |String| This required field is the name of a grid |
 | options          |Object| This required field contains the options for configuring your GrapheneDataGrid |
+
+## <a name="app-alert"></a>app.alert(options)
+This function initiates a temporary popup alert based on the options supplied.  
+
+| Argument         | Type | Description                                                                          |
+|------------------|---------------|-----------------------------------------------------------------------------|
+| options          |String / Object| This required field is either an alert String or Object which configures the alert. |
+| options.title    |String| Title affiliated with the alert |
+| options.content  |String| Body affiliated with the alert |
+| options.status   |String| Color of the  alert: (info, warning, error, success) |
+
+
