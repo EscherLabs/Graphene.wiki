@@ -11,6 +11,8 @@ _Note: `app` is only available within the context of the `this.callback` functio
 | [app.delete](#app-delete) |
 | [app.refresh](#app-refresh) |
 | [app.update](#app-update) |
+| [app.form](#app-form) |
+| [app.grid](#app-grid) |
 
 ## <a name="app-click"></a>app.click(selector, callback)
 This function registers a callback which is triggered when a user clicks on a DOM element matching the specified selector.
@@ -69,3 +71,19 @@ This function updates the app data object, and instructs the template rendering 
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
 | data             |Object| This is an optional data object which will be merged into the existing app data object, and serves as an easy way to update the app data object without performing an additional external assignment |
+
+## <a name="app-form"></a>app.form(form,el?)
+This function instantiates and returns an instance of the [GrapheneForms](https://docs.escherlabs.com/GrapheneForms/docs.html) form as defined in Micro App "Forms" tab, and optionally binds to a specified DOM element.  Subsequent calls to app.form with the same form name will return the same form which was previously instantiated.  Once a form has been bound to an element, it cannot be rebound to a different element without first destroying the form.  
+
+| Argument         | Type | Description                                                                          |
+|------------------|------|--------------------------------------------------------------------------------------|
+| form             |String / Object| This required field is either the name of a form (as defined in the Micro App "Forms" tab, or a GrapheneForms object definition. |
+| el               |String         | This optional field is a "css selector" to a given DOM element contained within the Micro App. Example: "#my-form"|
+
+## <a name="app-grid"></a>app.grid(name, options)
+This function instantiates and returns an instance of the [GrapheneDataGrid](https://docs.escherlabs.com/GrapheneDataGrid) grid.  
+
+| Argument         | Type | Description                                                                          |
+|------------------|------|--------------------------------------------------------------------------------------|
+| name             |String| This required field is the name of a grid |
+| options          |Object| This required field contains the options for configuring your GrapheneDataGrid |
