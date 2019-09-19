@@ -78,7 +78,7 @@ This function instantiates and returns an instance of the [GrapheneForms](https:
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
 | form             |String / Object| This required field is either the name of a form (as defined in the Micro App "Forms" tab, or a GrapheneForms object definition. |
-| el               |String         | This optional field is a "css selector" to a given DOM element contained within the Micro App. Example: "#my-form"|
+| selector         |String         | This optional field is a "css selector" to a given DOM element contained within the Micro App. Example: "#my-form"|
 
 ## <a name="app-grid"></a>app.grid(name, options)
 This function instantiates and returns an instance of the [GrapheneDataGrid](https://docs.escherlabs.com/GrapheneDataGrid) grid.  
