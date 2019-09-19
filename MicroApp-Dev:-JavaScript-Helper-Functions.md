@@ -72,7 +72,7 @@ This function updates the app data object, and instructs the template rendering 
 |------------------|------|--------------------------------------------------------------------------------------|
 | data             |Object| This is an optional data object which will be merged into the existing app data object, and serves as an easy way to update the app data object without performing an additional external assignment |
 
-## <a name="app-form"></a>app.form(form,el?)
+## <a name="app-form"></a>app.form(form,selector?)
 This function instantiates and returns an instance of the [GrapheneForms](https://docs.escherlabs.com/GrapheneForms/docs.html) form as defined in Micro App "Forms" tab, and optionally binds to a specified DOM element.  Subsequent calls to app.form with the same form name will return the same form which was previously instantiated.  Once a form has been bound to an element, it cannot be rebound to a different element without first destroying the form.  
 
 | Argument         | Type | Description                                                                          |
