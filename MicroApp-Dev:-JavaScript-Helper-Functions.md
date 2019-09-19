@@ -23,6 +23,13 @@ This function registers a callback which is triggered when a user clicks on a DO
 | selector         |String| This is the CSS selector string which maps to the element that should trigger a click event |
 | callback         |Function| This is the function that is called when the click event is triggered              |
 
+```javascript
+// Example
+app.click('#my-button',function(e) {
+  // The button was clicked!
+});
+``` 
+
 ## <a name="app-get"></a>app.get(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'GET' verb.
 
@@ -32,6 +39,15 @@ This function performs an AJAX request to a resource using the HTTP 'GET' verb.
 | data             |Object| This is an object which contains the data to be sent.  (Data is encoded as a standard URI "query" as part of the request) |
 | callback_success |Function| This is the function which will be called upon success (HTTP "200" Response Code)    |
 | callback_failure |Function| This is an optional which will be called upon failure (Non "200" Response Code)     |
+
+```javascript
+// Example
+app.get('colors',{'id':0},function(response) {
+  // Hooray!
+},function(response) {
+  // There was an error :-(!
+});
+``` 
 
 ## <a name="app-post"></a>app.post(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'POST' verb.
@@ -43,6 +59,15 @@ This function performs an AJAX request to a resource using the HTTP 'POST' verb.
 | callback_success |Function| This is the function which will be called upon success (HTTP "200" Response Code)    |
 | callback_failure |Function| This is an optional which will be called upon failure (Non "200" Response Code)     |
 
+```javascript
+// Example
+app.post('colors',{'color':'blue},function(response) {
+  // Hooray!
+},function(response) {
+  // There was an error :-(!
+});
+``` 
+
 ## <a name="app-put"></a>app.put(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'PUT' verb.
 
@@ -52,6 +77,15 @@ This function performs an AJAX request to a resource using the HTTP 'PUT' verb.
 | data             |Object| This is an object which contains the data to be sent.  (Data is encoded as x-www-form-urlencoded data as part of the request.  The "x-www-form-urlencoded" header is sent as part of the request.) |
 | callback_success |Function| This is the function which will be called upon success (HTTP "200" Response Code)    |
 | callback_failure |Function| This is an optional which will be called upon failure (Non "200" Response Code)     |
+
+```javascript
+// Example
+app.put('colors',{'id':0,'color':'red},function(response) {
+  // Hooray!
+},function(response) {
+  // There was an error :-(!
+});
+``` 
 
 ## <a name="app-delete"></a>app.delete(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'DELETE' verb.
@@ -63,8 +97,22 @@ This function performs an AJAX request to a resource using the HTTP 'DELETE' ver
 | callback_success |Function| This is the function which will be called upon success (HTTP "200" Response Code)    |
 | callback_failure |Function| This is an optional function which will be called upon failure (Non "200" Response Code)     |
 
+```javascript
+// Example
+app.delete('colors',{'id':0},function(response) {
+  // Hooray!
+},function(response) {
+  // There was an error :-(!
+});
+``` 
+
 ## <a name="app-refresh"></a>app.refresh()
-This function completely refreshes the application.  This includes refetching / initializing the data, and redrawing all templates, etc.  This function accepts no parameters.  
+This function completely refreshes the application.  This includes refetching / initializing the data, and redrawing all templates, etc.  This function accepts no parameters. 
+
+```javascript
+// Example
+app.refresh();
+``` 
 
 ## <a name="app-update"></a>app.update(data?)
 This function updates the app data object, and instructs the template rendering engine to re-render the templates (with updated data).  This function should be called whenever the app data object is updated.  Optionally, this function may accept parameters which will directly update the app data object. 
@@ -72,6 +120,13 @@ This function updates the app data object, and instructs the template rendering 
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
 | data             |Object| This is an optional data object which will be merged into the existing app data object, and serves as an easy way to update the app data object without performing an additional external assignment |
+```javascript
+// Examples
+app.data.favorite_color = blue;
+app.update();
+
+app.update({"favorite_color":"blue"});
+```
 
 ## <a name="app-form"></a>app.form(form,selector?)
 This function instantiates and returns an instance of the [GrapheneForms](https://docs.escherlabs.com/GrapheneForms/docs.html) form as defined in Micro App "Forms" tab, and optionally binds to a specified DOM element.  Subsequent calls to app.form with the same form name will return the same form which was previously instantiated.  Once a form has been bound to an element, it cannot be rebound to a different element without first destroying the form.  
@@ -80,6 +135,11 @@ This function instantiates and returns an instance of the [GrapheneForms](https:
 |------------------|------|--------------------------------------------------------------------------------------|
 | form             |String / Object| This required field is either the name of a form (as defined in the Micro App "Forms" tab, or a GrapheneForms object definition. |
 | selector         |String         | This optional field is a "css selector" to a given DOM element contained within the Micro App. Example: "#my-form"|
+```javascript
+// Examples
+var myForm = app.form('myForm')
+app.form('myForm','.my-form-here').on('change',function(e){ /* etc */ });
+```
 
 ## <a name="app-grid"></a>app.grid(name, options)
 This function instantiates and returns an instance of the [GrapheneDataGrid](https://docs.escherlabs.com/GrapheneDataGrid) grid.  
@@ -88,6 +148,14 @@ This function instantiates and returns an instance of the [GrapheneDataGrid](htt
 |------------------|------|--------------------------------------------------------------------------------------|
 | name             |String| This required field is the name of a grid |
 | options          |Object| This required field contains the options for configuring your GrapheneDataGrid |
+```javascript
+// Examples
+app.grid('Data',{
+   el: '#my-form-element', 
+   resource: "gridData",
+   form:"myForm"
+})
+```
 
 ## <a name="app-alert"></a>app.alert(options)
 This function initiates a temporary popup alert based on the options supplied.  
@@ -99,4 +167,8 @@ This function initiates a temporary popup alert based on the options supplied.
 | options.content  |String| Optional body affiliated with the alert |
 | options.status   |String| Optional color of the  alert: (info, warning, error, success) |
 
-
+```javascript
+// Examples
+app.alert({"title":"Hello","content":"World!","status":"warning"})
+app.alert("Hello World!")
+```
