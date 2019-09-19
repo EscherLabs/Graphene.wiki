@@ -33,7 +33,9 @@ app.click('#my-button',function(e) {
 ``` 
 
 ## <a name="app-get"></a>app.get(resource_name, data, callback_success, callback_failure?)
-This function performs an AJAX request to a resource using the HTTP 'GET' verb.
+This function performs an AJAX request to a resource using the HTTP 'GET' verb.  
+
+Note: the contents of the supplied "data" object are appended as query parameters to the resource URL.  For example `{"id":0}` is translated to `?id=0`.
 
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
@@ -54,6 +56,9 @@ app.get('colors',{'id':0},function(response) {
 ## <a name="app-post"></a>app.post(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'POST' verb.
 
+Note: the contents of the supplied "data" object are sent as x-www-form-urlencoded data to the defined resource API.  For example `{"id":0}` is translated to `id=0` and sent with a `Content-Type: application/x-www-form-urlencoded` header. 
+**This may change to support `Content-Type: application/json` encoded payloads at a later date, but is not supported currently**
+
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
 | resource_name    |String| This is the name of the resource as defined in the micro app definition              |
@@ -73,6 +78,9 @@ app.post('colors',{'color':'blue},function(response) {
 ## <a name="app-put"></a>app.put(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'PUT' verb.
 
+Note: the contents of the supplied "data" object are sent as x-www-form-urlencoded data to the defined resource API.  For example `{"id":0}` is translated to `id=0` and sent with a `Content-Type: application/x-www-form-urlencoded` header. 
+**This may change to support `Content-Type: application/json` encoded payloads at a later date, but is not supported currently**
+
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
 | resource_name    |String| This is the name of the resource as defined in the micro app definition              |
@@ -91,6 +99,9 @@ app.put('colors',{'id':0,'color':'red},function(response) {
 
 ## <a name="app-delete"></a>app.delete(resource_name, data, callback_success, callback_failure?)
 This function performs an AJAX request to a resource using the HTTP 'DELETE' verb.
+
+Note: the contents of the supplied "data" object are sent as x-www-form-urlencoded data to the defined resource API.  For example `{"id":0}` is translated to `id=0` and sent with a `Content-Type: application/x-www-form-urlencoded` header. 
+**This may change to support `Content-Type: application/json` encoded payloads at a later date, but is not supported currently**
 
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
