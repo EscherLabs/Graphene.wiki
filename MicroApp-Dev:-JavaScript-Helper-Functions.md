@@ -15,6 +15,7 @@ _Note: While `app.data` is available most everywhere, the `app` helper functions
 | [app.grid](#app-grid) |
 | [app.alert](#app-alert) |
 | [app.modal](#app-modal) |
+| [app.render](#app-render) |
 
 ## <a name="app-click"></a>app.click(selector, callback)
 This function registers a callback which is triggered when a user clicks on a DOM element matching the specified selector.
@@ -187,4 +188,24 @@ This function opens a modal based on the options supplied.
 ```javascript
 // Examples
 app.modal({"title":"Hello","content":"Here is the content!","status":"warning"})
+```
+
+## <a name="app-render"></a>app.render(template, data)
+This function renders a mustache template data provided.  
+
+| Argument         | Type | Description                                                                          |
+|------------------|---------------|-----------------------------------------------------------------------------|
+| template         |String| The name of a template, as defined in the "Templates" section of the Micro App|
+| data             |Object| Data to pass to the mustache renderer |
+
+```javascript
+// Example 1:
+// test_template content:
+// My Favorite Color is: {{color}}
+
+var output = app.render('test_template',{"color":"blue"})
+console.log(output)
+
+// Printed to Console:
+// My Favorite Color is: blue
 ```
