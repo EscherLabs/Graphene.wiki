@@ -14,6 +14,7 @@ _Note: While `app.data` is available most everywhere, the `app` helper functions
 | [app.form](#app-form) |
 | [app.grid](#app-grid) |
 | [app.alert](#app-alert) |
+| [app.modal](#app-modal) |
 
 ## <a name="app-click"></a>app.click(selector, callback)
 This function registers a callback which is triggered when a user clicks on a DOM element matching the specified selector.
@@ -171,4 +172,19 @@ This function initiates a temporary popup alert based on the options supplied.
 // Examples
 app.alert({"title":"Hello","content":"World!","status":"warning"})
 app.alert("Hello World!")
+```
+
+## <a name="app-modal"></a>app.modal(options)
+This function opens a modal based on the options supplied.  
+
+| Argument         | Type | Description                                                                          |
+|------------------|---------------|-----------------------------------------------------------------------------|
+| options          |Object| This required field is an Object which configures the modal. |
+| options.title    |String| Optional title affiliated with the modal |
+| options.content  |String| Optional body affiliated with the modal |
+| options.status   |String| Optional color of the modal title bar: (info, warning, error, success) |
+
+```javascript
+// Examples
+app.modal({"title":"Hello","content":"Here is the content!","status":"warning"})
 ```
