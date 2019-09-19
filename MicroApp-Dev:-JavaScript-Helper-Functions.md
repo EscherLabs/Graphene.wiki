@@ -95,8 +95,8 @@ This function initiates a temporary popup alert based on the options supplied.
 | Argument         | Type | Description                                                                          |
 |------------------|---------------|-----------------------------------------------------------------------------|
 | options          |String / Object| This required field is either an alert String or Object which configures the alert. |
-| options.title    |String| Title affiliated with the alert |
-| options.content  |String| Body affiliated with the alert |
-| options.status   |String| Color of the  alert: (info, warning, error, success) |
+| options.title    |String| Optional title affiliated with the alert |
+| options.content  |String| Optional body affiliated with the alert |
+| options.status   |String| Optional color of the  alert: (info, warning, error, success) |
 
 
