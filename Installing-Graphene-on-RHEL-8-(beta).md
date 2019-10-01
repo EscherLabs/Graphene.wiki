@@ -20,7 +20,7 @@ Note that as of the writing of this document, RHEL 8 has not yet been released a
 ### <a name="packages"></a>Install All Supporting Packages
 These include PHP (and extensions), MySQL Server, PHP/MySQL, Apache<br>
 ```shell
-sudo dnf install php.x86_64 php-json.x86_64 php-mbstring.x86_64 php-xml.x86_64 mysql-server.x86_64 php-mysqlnd.x86_64 httpd.x86_64
+sudo dnf install php.x86_64 php-json.x86_64 php-mbstring.x86_64 php-xml.x86_64 mysql-server.x86_64 php-mysqlnd.x86_64 httpd.x86_64 git
 ```
 
 ### <a name="composer"></a>Install Composer
