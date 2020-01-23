@@ -5,11 +5,12 @@ These instructions are for the installation and initial setup of Graphene on a L
 **For Linux:**<br>
 Install the following packages (or similar) using yum, dnf, apt-get, etc.<br>
 ```
-dnf install php.x86_64 php-json.x86_64 php-mbstring.x86_64 php-xml.x86_64 mysql-server.x86_64 php-mysqlnd.x86_64
+dnf install php.x86_64 php-json.x86_64 php-mbstring.x86_64 php-xml.x86_64 mysql-server.x86_64 php-mysqlnd.x86_64 nodejs.x86_64
 ```
 **For MacOS:**<br>
 Install the following packages using [brew](https://brew.sh/)<br>
 ```
+brew install node
 brew install php72
 brew link php72 --force
 ```
