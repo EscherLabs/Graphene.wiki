@@ -80,8 +80,13 @@ This function instantiates and returns an instance of the [GrapheneForms](https:
 | selector         |String         | This optional field is a "css selector" to a given DOM element contained within the Micro App. Example: "#my-form"|
 ```javascript
 // Examples
-var myForm = app.form('myForm')
-app.form('myForm','.my-form-here').on('change',function(e){ /* etc */ });
+// This will bind the form with the name "myForm" to a DOM element with the class "my-form-here"
+// When a user clicks the save button (triggers the save event), the form data will be
+// printed to the console.
+app.form('myForm','.my-form-here').on('save',function(form_event){ 
+  form_data = form_event.form.get();
+  console.log(form_data)
+});
 ```
 
 ## <a name="app-get"></a>app.get(resource_name, data, callback_success, callback_failure?)
