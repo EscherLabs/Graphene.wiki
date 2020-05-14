@@ -55,7 +55,10 @@ _Note: Not all fields are available in all places, so please reference the table
 | * |  |  |  |  |  | params |
 | * |  |  |  |  |  |  |
 | * |  | results of assignment url(not available for onExit) |  | data |  |  |
-| * |  | available after action taken (string) action being performed | action |  |  |  |
+| * |  | available after action taken (object) action being performed | action |  |  |  |
+| * |  | | | name |  |  |
+| * |  | | | label |  |  |
+| * |  | | | type |  |  |
 | * | * | current state (open / closed) (string) current state | state |  |  |  |
 | * | * | current status | status |  |  |  |
 | * | * |  | previous |  |  |  |
