@@ -87,6 +87,23 @@ app.form('myForm','.my-form-here').on('save',function(form_event){
   form_data = form_event.form.get();
   console.log(form_data)
 });
+
+// This will open the form with the name "myForm" in a modal
+// When a user clicks the "save" button (triggers the save event), the form data will be
+// printed to the console, and the modal will be closed.
+// When a user clicks the "cancel" button, the modal will be closed with no further actions
+app.form('myForm').modal().on('save',function(form_event){ 
+  form_data = form_event.form.get();
+  console.log(form_data)
+  form_event.form.trigger('close');
+}).on('cancel',function(form_event){ 
+  form_event.form.trigger('close');
+});
+
+// This will bind the form with the name "myForm" to a DOM element with the class "my-form-here"
+// The form will be pre-populated with first_name "John", and last_name "Doe"
+// No events have been bound
+app.form('myForm','.my-form-here').set({'first_name':'John','last_name':'Doe'});
 ```
 
 ## <a name="app-get"></a>app.get(resource_name, data, callback_success, callback_failure?)
