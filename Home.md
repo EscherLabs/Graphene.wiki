@@ -6,7 +6,8 @@ Use the index provided to navigate the textual tutorials, or reference the video
 |-----------------|
 |[Installing Graphene on RHEL8](#install)|
 |[Getting Started with Graphene](#start1)|
-|[Getting Started with Micro Apps and App Instances](#start2)|
+|[Getting Started with Micro Apps Part I (Instances and Fetching Resources)](#apps-pt-1)|
+|[Getting Started with Micro Apps Part II (Basic Scripts and Interactions)](#apps-pt-2)|
 |[Getting Started with Workflows](#workflows)|
 |[Setting up Graphene Group Sync](#groupsync)|
 |[Setting up Graphene Single Sign On (with CAS)](#sso)|
@@ -24,10 +25,15 @@ This video provides an introductory walkthrough explaining the hierarchical stru
 
 <a href="https://www.youtube.com/watch?v=qfW0iCJOlwA"><img width="600" src="https://img.youtube.com/vi/qfW0iCJOlwA/maxresdefault.jpg"></a>
 
-### <a name="start2"></a>Getting Started with Micro Apps and App Instances
+### <a name="apps-pt-1"></a>Getting Started with Micro Apps Part I (Instances and Fetching Resources)
 This video provides a very basic introduction into Micro Apps, App Instances, and Endpoints within Graphene
 
 <a href="https://www.youtube.com/watch?v=8cJtCwUSNKA"><img width="600" src="https://img.youtube.com/vi/8cJtCwUSNKA/maxresdefault.jpg"></a>
+
+### <a name="apps-pt-2"></a>Getting Started with Micro Apps Part II (Basic Scripts and Interactions)
+This video is the second in a series about developing Micro Apps.  In this video we talk about basic app interactivity, including app alerts, modals, click events, and a few others.  We also do a very basic introduction into app forms -- collecting end user information and using it to update the app data object.
+
+<a href="https://www.youtube.com/watch?v=0bQjkfrZRL8"><img width="600" src="https://img.youtube.com/vi/0bQjkfrZRL8/maxresdefault.jpg"></a>
 
 ### <a name="workflows"></a>Getting Started with Workflows
 This video provides a very basic introduction into building Workflows within Graphene
