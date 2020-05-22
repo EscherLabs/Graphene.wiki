@@ -8,7 +8,7 @@ Use the index provided to navigate the textual tutorials, or reference the video
 |[Getting Started with Graphene](#start1)|
 |[Getting Started with Micro Apps Part I (Instances and Fetching Resources)](#apps-pt-1)|
 |[Getting Started with Micro Apps Part II (Basic Scripts and Interactions)](#apps-pt-2)|
-|Getting Started with Micro Apps Part III (CRUD Functions via AJAX)](#apps-pt-3)|
+|[Getting Started with Micro Apps Part III (CRUD Functions via AJAX)](#apps-pt-3)|
 |[Getting Started with Workflows](#workflows)|
 |[Setting up Graphene Group Sync](#groupsync)|
 |[Setting up Graphene Single Sign On (with CAS)](#sso)|
