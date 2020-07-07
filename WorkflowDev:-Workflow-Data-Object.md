@@ -4,6 +4,7 @@ _Note: Not all fields are available in all places, so please reference the table
 
 | Server | Templates | Comments | Object / Array |  |  |  |
 |-|-|-|-|-|-|-|
+| * |   | Unique Workflow Submission ID (only exists after submission has been created) | id |  |  |  |
 | * | * | current results of the form | form |  |  |  |
 |  |  | user type populated with user info |  | user |  |  |
 |  |  |  |  |  | first_name |  |
