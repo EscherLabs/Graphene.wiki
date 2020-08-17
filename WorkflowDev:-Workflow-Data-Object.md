@@ -97,7 +97,7 @@ _Note: Not all fields are available in all places, so please reference the table
 |  | * |  |  | created_at |  |  |
 |  | * |  |  | updated_at |  |  |
 | * | * |  |  | comment |  |  |
-| * | * |  |  | state (after "action" was taken) |  |  |
+| * | * | current state after the "action" was taken |  | state |  |  |
 | * | * |  |  | status |  |  |
 |  |  |  |  | is |  |  |
 |  |  |  |  |  | open |  |
@@ -106,7 +106,7 @@ _Note: Not all fields are available in all places, so please reference the table
 | * | * |  |  | assignment |  |  |
 | * | * |  |  |  | id |  |
 | * | * |  |  |  | type |  |
-| * | * |  |  | previous (before "action" was taken)|  |  |
+| * | * | previous state/status before the "action" was taken |  | previous |  |  |
 | * |  |  |  |  | state |  |
 |  |  |  |  |  | status |  |
 | * |  |  |  | actor |  |  |
