@@ -99,22 +99,21 @@ _Note: Not all fields are available in all places, so please reference the table
 | * | * |  |  | comment |  |  |
 | * | * | current state after the "action" was taken |  | state |  |  |
 | * | * |  |  | status |  |  |
-|  |  |  |  | is |  |  |
-|  |  |  |  |  | open |  |
-|  |  |  |  |  | closed |  |
-|  |  |  |  |  | initial |  |
+|  | * |  |  | is |  |  |
+|  | * |  |  |  | open |  |
+|  | * |  |  |  | closed |  |
+|  | * |  |  |  | initial |  |
 | * | * |  |  | assignment |  |  |
 | * | * |  |  |  | id |  |
 | * | * |  |  |  | type |  |
 | * | * | previous state/status before the "action" was taken |  | previous |  |  |
-| * |  |  |  |  | state |  |
-|  |  |  |  |  | status |  |
-| * |  |  |  | actor |  |  |
-|  |  |  |  |  | first_name |  |
-|  |  |  |  |  | last_name |  |
-|  |  |  |  |  | email |  |
-|  |  |  |  |  | unique_id |  |
-|  |  |  |  |  | id |  |
-|  |  |  |  |  | params |  |
-| * |  |  |  |  | is |  |
-|  |  |  |  |  |  | owner |
+| * | * |  |  |  | state |  |
+| * | * |  |  | actor |  |  |
+|  | * |  |  |  | first_name |  |
+|  | * |  |  |  | last_name |  |
+|  | * |  |  |  | email |  |
+|  | * |  |  |  | unique_id |  |
+| * | * |  |  |  | id |  |
+|  | * |  |  |  | params |  |
+|  | * |  |  |  | is |  |
+|  | * |  |  |  |  | owner |
