@@ -90,31 +90,31 @@ _Note: Not all fields are available in all places, so please reference the table
 | * | * |  |  |  |  | stable |
 | * | * |  |  | name |  |  |
 | * | * |  |  | description |  |  |
-|  | * | history (array) | history[] |  |  |  |
-|  | * |  |  | id |  |  |
-|  | * |  |  | data |  |  |
-|  | * |  |  | action |  |  |
+| * | * | history (array) | history[] |  |  |  |
+| * | * |  |  | id |  |  |
+| * | * |  |  | data |  |  |
+| * | * |  |  | action |  |  |
 |  | * |  |  | created_at |  |  |
 |  | * |  |  | updated_at |  |  |
-|  | * |  |  | comment |  |  |
-|  | * |  |  | state |  |  |
-|  | * |  |  | status |  |  |
+| * | * |  |  | comment |  |  |
+| * | * |  |  | state (after "action" was taken) |  |  |
+| * | * |  |  | status |  |  |
 |  |  |  |  | is |  |  |
 |  |  |  |  |  | open |  |
 |  |  |  |  |  | closed |  |
 |  |  |  |  |  | initial |  |
-|  | * |  |  | assignment |  |  |
-|  | * |  |  |  | id |  |
-|  | * |  |  |  | type |  |
-|  | * |  |  | previous |  |  |
-|  |  |  |  |  | state |  |
+| * | * |  |  | assignment |  |  |
+| * | * |  |  |  | id |  |
+| * | * |  |  |  | type |  |
+| * | * |  |  | previous (before "action" was taken)|  |  |
+| * |  |  |  |  | state |  |
 |  |  |  |  |  | status |  |
-|  |  |  |  | actor |  |  |
+| * |  |  |  | actor |  |  |
 |  |  |  |  |  | first_name |  |
 |  |  |  |  |  | last_name |  |
 |  |  |  |  |  | email |  |
 |  |  |  |  |  | unique_id |  |
 |  |  |  |  |  | id |  |
 |  |  |  |  |  | params |  |
-|  |  |  |  |  | is |  |
+| * |  |  |  |  | is |  |
 |  |  |  |  |  |  | owner |
