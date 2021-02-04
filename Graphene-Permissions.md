@@ -1,4 +1,4 @@
-### Below are the various roles that a given user can have, and the permissions (actions) which they can perform as a result.
+### Below are the various roles that a given user can have, and the permissions (actions) which they can perform as a result. 
 
 | Permission                       | Site Admin | Site Dev | App Dev | Group Content Admin | Group App Admin |
 |----------------------------------|------------|----------|---------|---------------------|-----------------|
