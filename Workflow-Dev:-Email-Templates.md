@@ -7,6 +7,11 @@ Graphene Workflow Custom Emails utilize the [mustache templating language](https
 
 Using these basic techniques in conjunction with the data available (below), it should be possible to construct an email which conveys the relevant information in a meaningful way.
 
+### Notes and Considerations
+The template objects as outlined in this document, while similar, are fundamentally different from the template objects available for building workflow submission reports.  The email templates _only_ support Mustache syntax, whereas the report templates utilize Ractive, which is a superset of mustache.  Additionally, the report templates employ a considerably degree of preprocessing to the "form" object, such that additional data fields are available that are not available in email templates.  
+
+Email Templates do _not_ support HTML syntax, as they are sent entirely in plain text.  
+
 ## Available Mustache Data Objects
 
 ### Submission ID:
