@@ -49,7 +49,7 @@ If you want to know if the `owner` of the workflow is also the `actor`, you can 
 ```
 {{#owner.is.actor}}Owner is the Actor{{/owner.is_actor}} 
 ```
-### Action:
+### Action(s):
 This is the most recent action which was taken on this workflow submission by the actor.
 ```
 {{action.label}} (The human readable label associated with this action -- this is probably what you want in most situation)
@@ -143,30 +143,54 @@ If the assignment is of `type` `group`, you may also access information about ea
 The following is an example of a generic email which might be sent to the people who have been most recently assigned to a workflow, instructing them that they need to take action on that workflow submission.
 
 ```
-{{#assignment.user}}{{first_name}} {{last_name}} - <br><br>{{/assignment.user}}
-{{#assignment.group}}"{{name}}" Group Member - <br><br>{{/assignment.group}}
+{{#assignment.user}}{{first_name}} {{last_name}} - 
+
+{{/assignment.user}}
+{{#assignment.group}}"{{name}}" Group Member - 
+
+{{/assignment.group}}
 You have been assigned the "{{workflow.name}}" workflow, which was  
-submitted by {{owner.first_name}} {{owner.last_name}}.<br><br>
-{{#is.closed}}The workflow is currently CLOSED and in the "{{state}}" state. <br><br>{{/is.closed}}
+submitted by {{owner.first_name}} {{owner.last_name}}.
+
+
+{{#is.closed}}The workflow is currently CLOSED and in the "{{state}}" state. 
+
+{{/is.closed}}
 {{^was.initial}}
     This workflow was last updated by {{actor.first_name}} {{actor.last_name}} who performed
-    the "{{action.label}}" action.  <br><br>
-    {{#comment}}They also provided the following comment: "{{{comment}}}"<br><br>{{/comment}}
+    the "{{action.label}}" action.  
+
+
+    {{#comment}}They also provided the following comment: "{{{comment}}}"
+
+{{/comment}}
 {{/was.initial}}
-{{^is.actionable}} There are no actions to take at this time.<br><br>{{/is.actionable}} 
+{{^is.actionable}} There are no actions to take at this time.
+
+{{/is.actionable}} 
 {{#is.actionable}} 
     {{#actions.1}}
-        You may take any of the following actions: {{#actions}}"{{label}}", {{/actions}}<br><br>
+        You may take any of the following actions: {{#actions}}"{{label}}", {{/actions}}
+
+
     {{/actions.1}}
     {{^actions.1}}
-        You may take the following action: "{{actions.0.label}}"<br><br>
+        You may take the following action: "{{actions.0.label}}"
+
+
     {{/actions.1}}
 {{/is.actionable}}
-{{#is.open}}The workflow is currently OPEN and in the "{{state}}" state.<br><br>{{/is.open}}
+{{#is.open}}The workflow is currently OPEN and in the "{{state}}" state.
+
+{{/is.open}}
 {{#is.actionable}}
-    To take actions, or view the history / current status, visit the following: {{report_url}}<br><br>
+    To take actions, or view the history / current status, visit the following: {{report_url}}
+
+
 {{/is.actionable}}
 {{^is.actionable}}
-    You may view the full history of this workflow here: {{report_url}}<br><br>
+    You may view the full history of this workflow here: {{report_url}}
+
+
 {{/is.actionable}}
 ```
