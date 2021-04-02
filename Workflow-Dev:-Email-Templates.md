@@ -143,54 +143,37 @@ If the assignment is of `type` `group`, you may also access information about ea
 The following is an example of a generic email which might be sent to the people who have been most recently assigned to a workflow, instructing them that they need to take action on that workflow submission.
 
 ```
-{{#assignment.user}}{{first_name}} {{last_name}} - 
+{{#assignment.user}}{{first_name}} {{last_name}} - {{/assignment.user}}
+{{#assignment.group}}"{{name}}" Group Member - {{/assignment.group}}
 
-{{/assignment.user}}
-{{#assignment.group}}"{{name}}" Group Member - 
-
-{{/assignment.group}}
 You have been assigned the "{{workflow.name}}" workflow, which was  
 submitted by {{owner.first_name}} {{owner.last_name}}.
 
+{{#is.closed}}The workflow is currently CLOSED and in the "{{state}}" state. {{/is.closed}}
 
-{{#is.closed}}The workflow is currently CLOSED and in the "{{state}}" state. 
-
-{{/is.closed}}
 {{^was.initial}}
     This workflow was last updated by {{actor.first_name}} {{actor.last_name}} who performed
     the "{{action.label}}" action.  
 
-
-    {{#comment}}They also provided the following comment: "{{{comment}}}"
-
-{{/comment}}
+    {{#comment}}They also provided the following comment: "{{{comment}}}"{{/comment}}
 {{/was.initial}}
-{{^is.actionable}} There are no actions to take at this time.
 
-{{/is.actionable}} 
+{{^is.actionable}} There are no actions to take at this time.{{/is.actionable}} 
+
 {{#is.actionable}} 
     {{#actions.1}}
         You may take any of the following actions: {{#actions}}"{{label}}", {{/actions}}
-
-
     {{/actions.1}}
     {{^actions.1}}
         You may take the following action: "{{actions.0.label}}"
-
-
     {{/actions.1}}
 {{/is.actionable}}
-{{#is.open}}The workflow is currently OPEN and in the "{{state}}" state.
+{{#is.open}}The workflow is currently OPEN and in the "{{state}}" state.{{/is.open}}
 
-{{/is.open}}
 {{#is.actionable}}
     To take actions, or view the history / current status, visit the following: {{report_url}}
-
-
 {{/is.actionable}}
 {{^is.actionable}}
     You may view the full history of this workflow here: {{report_url}}
-
-
 {{/is.actionable}}
 ```
