@@ -25,13 +25,12 @@ Data object of any field from the form.  (Note that this requires intimate knowl
 {{form.favorite_pizza_flavor}}
 ```
 ### Owner / Original Submitter User Information:
-This is information about the original user who submitted this workflow submission.  (The Owner)
+This is information about the original person who initiated / submitted this workflow submission.  (The Owner)
 ```
 {{owner.first_name}}
 {{owner.last_name}}
 {{owner.email}}
 {{owner.unique_id}} (User's BNumber)
-{{#owner.is.actor}}Owner is the Actor{{/owner.is_actor}} (Truthy check to see if the owner is the person who took the most recent action on the workflow submission)
 ```
 ### Actor User Information:
 This is information about the person who most recently took an action on this workflow submission.  (The Actor)
@@ -41,12 +40,24 @@ This is information about the person who most recently took an action on this wo
 {{actor.email}}
 {{actor.unique_id}} (Actor's BNumber)
 ```
+If you want to know if the `owner` of the workflow is also the `actor`, you can do so with the following:
+```
+{{#owner.is.actor}}Owner is the Actor{{/owner.is_actor}} 
+```
 ### Action:
 This is the most recent action which was taken on this workflow submission by the actor.
 ```
 {{action.label}} (The human readable label associated with this action -- this is probably what you want in most situation)
 {{action.name}} (The internal name associated with this action)
 {{action.type}}
+```
+This will print out a comma separated list of all available actions (which can be taken by the currently assigned user / group members) in the current state
+```
+{{#actions}}{{label}}, {{/actions}}
+```
+If you want to conditionally display some information depending on whether there is at least one available action in the current state, you may use the following:
+```
+{{#is.actionable}}There's at least one action to take{{/is.actionable}}
 ```
 ### Workflow Submission Status:
 This is the current status of the workflow:
@@ -94,15 +105,6 @@ This is the most recent comment which was left by the user/actor when performing
 You can also use standard mustache syntax to see if the actor left a comment at all
 ```
 {{#comment}}The actor left a non-empty comment{{/comment}}
-```
-### Workflow Submission Actions
-This will print out a comma separated list of all available actions in the current state
-```
-{{#actions}}{{.}}, {{/actions}}
-```
-If you want to conditionally display some information depending on whether there is at least one available action, you may use the following:
-```
-{{#is.actionable}}There's at least one action to take{{/is.actionable}}
 ```
 ### Current Assignment Information
 You can access information about the current assignment for the workflow submission.  This one is a little bit tricky, however, as you need to be aware of whether the submission is currently assigned to an individual user or a group.  
