@@ -37,21 +37,32 @@ This is the most recent action which was taken on this workflow submission by th
 {{action.name}} (The internal name associated with this action)
 {{action.type}}
 ```
-### Workflow Submission Current Status (open/closed/new):
+### Workflow Submission Status:
+This is the current status of the workflow:
 ```
 {{status}} (open/closed/new)
 ```
-### Workflow Submission Previous Status (open/closed/new):
+You may alternatively access the previous status of the workflow submission:
 ```
 {{previous_status}} (open/closed/new)
 ```
-### Workflow Submission Current State:
+If you want to conditionally display some text based on whether the workflow is currently open or closed (based on the current status), you may use either of the following:
 ```
-{{state}} State that the workflow is currently in (based on the state blocks in the workflow definition)
+{{#is.open}}The workflow is open{{/is.open}}
+{{#is.closed}}The workflow is closed{{/is.closed}}
 ```
-### Workflow Submission Previous State:
+### Workflow Submission State:
+State that the workflow is currently in (based on the state blocks in the workflow definition):
 ```
-{{previous_state}} State that the workflow just left (based on the state blocks in the workflow definition)
+{{state}} 
+```
+State that the workflow just left (based on the state blocks in the workflow definition):
+```
+{{previous_state}} 
+```
+If you wish to conditionally display some information depending on whether the user is currently in the initial (starting) state, you may use the following:
+```
+{{#is.initial}}The workflow is in the initial state{{/is.initial}}
 ```
 ### General Information about the Workflow (not this particular submission):
 ```
@@ -73,27 +84,14 @@ You can also use standard mustache syntax to see if the actor left a comment at 
 ```
 {{#comment}}{{comment}}{{/comment}}
 ```
-
-### Comment:
-This is the most recent comment which was left by the user/actor when performing the most recent "action"
-```
-{{comment}}
-```
-You can also use standard mustache syntax to see if the actor left a comment at all
-```
-{{#comment}}{{comment}}{{/comment}}
-```
-###Logical "Truths" regarding the current workflow submission
-```
-{{#is.actionable}}There's at least one action to take{{/is.actionable}}
-{{#is.open}}The workflow is open{{/is.open}}
-{{#is.closed}}The workflow is closed{{/is.closed}}
-{{#is.initial}}The workflow is in the initial state{{/is.initial}}
-```
-### Workflow Submission Currently Available Actions
+### Workflow Submission Actions
 This will print out a comma separated list of all available actions in the current state
 ```
 {{#actions}}{{.}}, {{/actions}}
+```
+If you want to conditionally display some information depending on whether there is at least one available action, you may use the following:
+```
+{{#is.actionable}}There's at least one action to take{{/is.actionable}}
 ```
 ### Current Assignment Information
 You can access information about the current assignment for the workflow submission.  This one is a little bit tricky, however, as you need to be aware of whether the submission is currently assigned to an individual user or a group.  
