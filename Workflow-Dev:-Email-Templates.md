@@ -114,7 +114,6 @@ You can access information about the current assignment for the workflow submiss
 ```
 If the assignment `type` is `user`, you may additionally access the following:
 ```
-(Only available if the assignment type is user)
 {{assignment.user.first_name}}
 {{assignment.user.last_name}}
 {{assignment.user.email}}
