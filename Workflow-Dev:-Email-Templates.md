@@ -1,3 +1,14 @@
+## Overview
+Graphene Workflow Custom Emails utilize the [mustache templating language](https://mustache.github.io/mustache.5.html) for injecting current data regarding the workflow into the emails themselves. Mustache is typically used in the following ways:
+
+* Simply Print the Data: `{{my_data}}`
+* Check to see if the data is "truthy" (non-empty / non-zero / non-null): `{{#my_data}}Data is truthy{{/my_data}}{{^my_data}}Data is not truthy{{/my_data}}`
+* Iterate through a list of something: `{{#pizza_toppings}} Topping: {{name}} {{/pizza_toppings}}`
+
+Using these basic techniques in conjunction with the data available (below), it should be possible to construct an email which conveys the relevant information in a meaningful way.
+
+## Available Mustache Data Objects
+
 ### Submission ID:
 Unique ID of the workflow submission 
 ```
@@ -121,4 +132,35 @@ If the assignment is of `type` `group`, you may also access information about ea
   {{email}}
   {{unique_id}}
 {{#assignment.group.members}}
+```
+## Default Email Example
+The following is an example of a generic email which might be sent to the people who have been most recently assigned to a workflow, instructing them that they need to take action on that workflow submission.
+
+```
+{{#assignment.user}}{{first_name}} {{last_name}} - <br><br>{{/assignment.user}}
+{{#assignment.group}}"{{name}}" Group Member - <br><br>{{/assignment.group}}
+You have been assigned the "{{workflow.name}}" workflow, which was  
+submitted by {{owner.first_name}} {{owner.last_name}}.<br><br>
+{{#is.closed}}The workflow is currently CLOSED and in the "{{state}}" state. <br><br>{{/is.closed}}
+{{^was.initial}}
+    This workflow was last updated by {{actor.first_name}} {{actor.last_name}} who performed
+    the "{{action.label}}" action.  <br><br>
+    {{#comment}}They also provided the following comment: "{{{comment}}}"<br><br>{{/comment}}
+{{/was.initial}}
+{{^is.actionable}} There are no actions to take at this time.<br><br>{{/is.actionable}} 
+{{#is.actionable}} 
+    {{#actions.1}}
+        You may take any of the following actions: {{#actions}}"{{label}}", {{/actions}}<br><br>
+    {{/actions.1}}
+    {{^actions.1}}
+        You may take the following action: "{{actions.0.label}}"<br><br>
+    {{/actions.1}}
+{{/is.actionable}}
+{{#is.open}}The workflow is currently OPEN and in the "{{state}}" state.<br><br>{{/is.open}}
+{{#is.actionable}}
+    To take actions, or view the history / current status, visit the following: {{report_url}}<br><br>
+{{/is.actionable}}
+{{^is.actionable}}
+    You may view the full history of this workflow here: {{report_url}}<br><br>
+{{/is.actionable}}
 ```
