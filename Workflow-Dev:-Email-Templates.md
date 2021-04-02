@@ -82,7 +82,7 @@ This is the most recent comment which was left by the user/actor when performing
 ```
 You can also use standard mustache syntax to see if the actor left a comment at all
 ```
-{{#comment}}{{comment}}{{/comment}}
+{{#comment}}The actor left a non-empty comment{{/comment}}
 ```
 ### Workflow Submission Actions
 This will print out a comma separated list of all available actions in the current state
