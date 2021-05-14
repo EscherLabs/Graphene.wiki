@@ -30,6 +30,7 @@
 | Instantiate Workflow Instances   | x          |          | x***             |                     | x***                     |
 | View Workflow Instance Submission|            |          |                  | x                   | x                        |
 | View Workflow Instance Reports   |            |          |                  | x                   | x                        |
+| Access / Edit API Gateway APIs   |            | x        |                  |                     |                          |
 
 <sub>* Can only replicate their own permissions for new admins.  (Content Admin cannot assign App Admin permissions to another user</sub><br>
 <sub>** Can only create a composite group where the user is an admin of both the child and parent groups</sub><br>
