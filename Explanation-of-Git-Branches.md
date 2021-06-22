@@ -2,10 +2,10 @@
 Graphene development/deployment makes use of a number of different branches with different levels of stability.  Depending on your use case, you may wish to utilize one or more of the different branches outlined below.
 
 ## Graphene Branches
-### [bingahmton-staging](https://github.com/EscherLabs/Graphene/tree/binghamton-staging)
+### [binghamton-staging](https://github.com/EscherLabs/Graphene/tree/binghamton-staging)
 The `binghamton-staging` branch is made up of code commits which Binghamton University is actively testing for deployment in the near future.  This branch is often unstable, as it contains bleeding edge features, untested patches, upgrades, and other commits.  Once the `binghamton-staging` branch reaches a significant level of maturity (through developer QA testing), the code is merge into the `binghamton-prod-actual` branch.  There is no established time period for moving from `binghamton-staging` to `binghamton-prod-actual`, but we generally like to keep binghamton-staging no more than ~30 days behind the `binghamton-prod-actual` branch.  
 
-### [bingahmton-prod-actual](https://github.com/EscherLabs/Graphene/tree/binghamton-prod-actual)
+### [binghamton-prod-actual](https://github.com/EscherLabs/Graphene/tree/binghamton-prod-actual)
 The `binghamton-prod-actual` contains code which is actively running in a production environment, and serves as the backbone for 
 Binghamton University's [my.binghamton.edu](https://my.binghamton.edu) portal.  This branch is largely stable, though it may contain a few unexpected bugs which were not discovered during testing in the `binghamton-staging` branch.  If critical bugs are found in the `binghamton-staging` branch, they _may_ be fixed within 24-48 hours of being discovered, and committed directly into the `binghamton-prod-actual` branch, skipping the `binghamton-staging` branch. 
 
