@@ -260,9 +260,10 @@ console.log(output)
 
 ## <a name="app-update"></a>app.update(data?)
 This function does the following:
-* updates the app data object (app.data)
-* instructs the template rendering engine to re-render the templates (with updated data)
-* instructs the form engine to reprocess / reload any resources (with updated data)  
+* Updates the app.data object
+* Instructs the template rendering engine (Ractive) to re-render the templates (with updated data)
+* Instructs the form engine (Graphene Forms) to reprocess / reload any resources (with updated data)  
+
 This function should be called whenever the app data object is updated.  Optionally, this function may accept parameters which will directly update the app data object. 
 
 | Argument         | Type | Description                                                                          |
