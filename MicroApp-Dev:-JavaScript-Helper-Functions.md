@@ -259,7 +259,11 @@ console.log(output)
 ```
 
 ## <a name="app-update"></a>app.update(data?)
-This function updates the app data object, and instructs the template rendering engine to re-render the templates (with updated data).  This function should be called whenever the app data object is updated.  Optionally, this function may accept parameters which will directly update the app data object. 
+This function does the following:
+* updates the app data object (app.data)
+* instructs the template rendering engine to re-render the templates (with updated data)
+* instructs the form engine to reprocess / reload any resources (with updated data)  
+This function should be called whenever the app data object is updated.  Optionally, this function may accept parameters which will directly update the app data object. 
 
 | Argument         | Type | Description                                                                          |
 |------------------|------|--------------------------------------------------------------------------------------|
